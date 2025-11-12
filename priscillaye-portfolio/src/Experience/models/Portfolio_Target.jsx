@@ -8,16 +8,78 @@ import { useGLTF } from '@react-three/drei'
 import gsap from "gsap";
 import { convertMaterialsToBasic } from '../utils/convertToBasic'
 import { useNavigate } from "react-router";
+import { useExperienceStore } from '../../stores/experienceStore';
 
 export default function Model(props) {
   const { nodes, materials } = useGLTF('/models/Portfolio_Target.glb')
 
   const newMaterials = convertMaterialsToBasic(materials);
   let navigate = useNavigate();
+  const { setAnimationTrigger } = useExperienceStore();
 
   console.log(nodes["target_about_button_three"]);
   // Create refs for each mesh
   const meshRefs = React.useRef({});
+
+  // Animation function
+  const playIntroAnimation = React.useCallback(() => {
+    console.log("🎬 Playing intro animation!");
+    const animationTargets = [
+      "target_mywork_button_three",
+      "target_about_button_three",
+      "target_contact_button_three", 
+      "target_github_button_three",
+      "target_linkedin_button_three",
+      "target_youtube_button_three"
+    ];
+
+    animationTargets.forEach((name, index) => {
+      const mesh = meshRefs.current[name];
+      
+      // Animate to original scale with staggered delay
+      gsap.to(mesh.scale, {
+        x: mesh.userData.initialScale.x,
+        y: mesh.userData.initialScale.y,
+        z: mesh.userData.initialScale.z,
+        duration: 0.8,
+        delay: index * 0.1, // Stagger animation
+        ease: "back.out(1.8)",
+        onComplete: () => console.log(`🎉 ${name} animation complete`)
+      });
+    });
+  }, []);
+
+  // Initialize button scales to 0 and register animation trigger
+  React.useEffect(() => {
+    const animationTargets = [
+      "target_about_button_three",
+      "target_contact_button_three", 
+      "target_mywork_button_three",
+      "target_github_button_three",
+      "target_youtube_button_three",
+      "target_linkedin_button_three"
+    ];
+
+    // Initially set all buttons to scale 0
+    animationTargets.forEach((name) => {
+      const mesh = meshRefs.current[name];
+      if (mesh) {
+        // Store original scale
+        if (!mesh.userData.initialScale) {
+          mesh.userData.initialScale = {
+            x: mesh.scale.x,
+            y: mesh.scale.y,
+            z: mesh.scale.z,
+          };
+        }
+        
+        // Set scale to 0 initially
+        mesh.scale.set(0, 0, 0);
+      }
+    });
+
+    setAnimationTrigger(playIntroAnimation);
+  }, [playIntroAnimation, setAnimationTrigger]);
 
   const onHover = (name, isHovered) => {
     const mesh = meshRefs.current[name];
@@ -39,7 +101,7 @@ export default function Model(props) {
       };
     }
 
-    let scale = 1.4;
+    let scale = 1.35;
     gsap.killTweensOf(mesh.scale);
     gsap.killTweensOf(mesh.rotation);
     gsap.killTweensOf(mesh.position);
@@ -264,6 +326,9 @@ export default function Model(props) {
           window.open("https://github.com/ScriptKitKat", "_blank", "noopener,noreferrer");
         }}
       />
+      <>
+      {/* {isFirstVisit && <TutorialHighlight />} */}
+      </>
       <mesh
         ref={ref => meshRefs.current["target_linkedin_button_three"] = ref}
         geometry={nodes.target_linkedin_button_three.geometry}

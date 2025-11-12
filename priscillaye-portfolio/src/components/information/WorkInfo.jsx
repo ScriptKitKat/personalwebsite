@@ -7,7 +7,7 @@ const MyWork = () => {
       title: "Restoria",
       description:
         "A Video Game about helping the environment by saving birbs",
-      logo: "/images/aggienexus.png",
+      logo: "/images/restoriaImage.webp",
       tech: ["Godot", "Pixel Art", "Shaders"],
       links: [{type: "github", url: "https://github.com/ScriptKitKat/game"},
                 {type: "demo", url: "https://scriptkitkat.itch.io/restoria"}
@@ -17,7 +17,7 @@ const MyWork = () => {
       title: "CoralGuard",
       description:
         "A web app that helps protect coral reefs with through AI early bleaching dectection",
-      logo: "/images/nestrec.png",
+      logo: "/images/coralGuardImage.webp",
       tech: ["Flask", "Python", "Collab", "PyTorch"],
       links: [
         { type: "github", url: "https://github.com/ScriptKitKat/Coral" },
@@ -28,7 +28,7 @@ const MyWork = () => {
       title: "Rapid Removal",
       description:
         "Website for a waste removal company with a modern, sleek style️",
-      logo: "/images/spotify.png",
+      logo: "/images/rapidRemovalImage.webp",
       tech: ["TypeScript", "Next", "Tailwind CSS", "Node.js", "Figma"],
       links: [
         { type: "github", url: "https://github.com/ScriptKitKat/rapid-removal" },
@@ -39,7 +39,7 @@ const MyWork = () => {
       title: "Extended Essay",
       description:
         "Essay on the mathematics behind Neural Networks",
-      logo: "/images/spotify.png",
+      logo: "/images/EEImage.webp",
       tech: ["Latex", "Python", "Google Collab"],
       links: [
         { type: "essay", url: "https://github.com/ScriptKitKat/Extended-Essay" },
@@ -48,7 +48,7 @@ const MyWork = () => {
     {
       title: "CURIEosity",
       description: "Founder of a female-led non-profit that promotes STEM education",
-      logo: "/images/spotify.png",
+      logo: "/images/curieosityImage.webp",
       tech: ["TypeScript", "Next", "Tailwind CSS", "Node.js"],
       links: [
         { type: "website", url: "https://www.curieosity.org/" },
@@ -57,7 +57,7 @@ const MyWork = () => {
     {
       title: "Personal Portfolio",
       description: "This project! lollll",
-      logo: "/images/spotify.png",
+      logo: "/images/personalWebsiteImage.webp",
       tech: ["3JS", "Blender", "Vite", "React", "GSAP"],
       links: [
         { type: "website", url: "https://priscillaye.me/" },

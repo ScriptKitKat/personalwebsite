@@ -40,8 +40,16 @@
   font-size: 2rem;
   font-weight: 600;
   animation: fadeIn 1s ease-in;
+  align-items: center;
   &.fade-out {
     animation: fadeOut 0.5s ease-in forwards;
+  }
+
+  p{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: 0.5rem;
   }
 }
 

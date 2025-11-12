@@ -5,6 +5,7 @@ import LoadingPage from "./pages/LoadingPage/LoadingPage";
 import Router from "./routes/Router";
 import { useResponsiveStore } from "./stores/useResponsiveStore";
 import MusicButton from './components/MusicButton';
+import TutorialExperience from "./Experience/TutorialScene";
 
 function App() {
 
@@ -20,6 +21,7 @@ function App() {
     return (
         <>
             <LoadingPage />
+            {/* <TutorialExperience /> */}
             <Router />
             <Experience />
             <MusicButton />

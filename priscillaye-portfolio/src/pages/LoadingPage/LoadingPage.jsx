@@ -22,10 +22,11 @@ export default function LoadingScreen({ onFinish }) {
     if (progress === 100 && !onlyOnce) {
       setOnlyOnce(true);
       setShowWelcome(true);
-      setIsExperienceReady();
 
       setTimeout(() => {
         setFadeOut(true);
+        // Trigger the intro animation right when fade starts
+        setIsExperienceReady();
         setTimeout(() => {
           setIsVisible(false);
           if (onFinish) onFinish();
@@ -55,7 +56,10 @@ export default function LoadingScreen({ onFinish }) {
           Loading
         </div>
       ) : (
-        <h1 className={`welcome-text${fadeOut ? " fade-out" : ""}`}>Welcome</h1>
+        <div className={`welcome-text${fadeOut ? " fade-out" : ""}`}>
+          <h1>Welcome</h1>
+          <p>click & drag to rotate, two fingers to zoom & pan</p>
+        </div>
       )}
     </div>
   );
