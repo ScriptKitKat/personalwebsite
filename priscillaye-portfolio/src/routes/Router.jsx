@@ -4,6 +4,7 @@ import ContactPage from "../pages/ContactPage/ContactPage";
 import WorkPage from "../pages/WorkPage/WorkPage";
 import NotFoundPage from "../pages/NotFoundPage/NotFoundPage";
 import HomePage from "../pages/HomePage/HomePage";
+import PrivacyPolicyPage from "../pages/PrivacyPolicyPage/PrivacyPolicyPage";
 import { Route, Routes } from "react-router";
 
 const Router = () => {
@@ -31,6 +32,12 @@ const Router = () => {
                 path="contact"
                 element={
                     <ContactPage />
+                }
+            />
+            <Route
+                path="thosewho24privacypolicy"
+                element={
+                    <PrivacyPolicyPage />
                 }
             />
             <Route path="*" element={<NotFoundPage />} />
