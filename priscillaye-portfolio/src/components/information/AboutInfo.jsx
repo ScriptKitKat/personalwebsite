@@ -28,6 +28,7 @@ const AboutInfo = () => {
         </div>
       </div>
       <div className="about-me">
+        <h3>Building products that solve problems</h3>
         <p>
           Hey everyone! I'm Priscilla Ye, a Computer Science &amp; Business Honors
           student at <span>The University of Texas at Austin</span>. I love
