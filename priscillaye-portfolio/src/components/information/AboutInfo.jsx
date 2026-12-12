@@ -28,25 +28,21 @@ const AboutInfo = () => {
         </div>
       </div>
       <div className="about-me">
-        <h3>Building products that solve problems. Life-long learner. Newbie. </h3>
-        <p>Hello there! I am Priscilla Ye, a current Computer Science & Business student attending <span>The University of Texas at Austin</span>. I love exploring new technologies, hackathons, and meeting new people. (Feel free to reach out by email!) </p>
+        <p>
+          Hey everyone! I'm Priscilla Ye, a Computer Science &amp; Business Honors
+          student at <span>The University of Texas at Austin</span>. I love
+          building things at the intersection of AI, product, + community. I'm
+          creating my own startup :)
+        </p>
         <p>When I'm free, you'll find me bird watching (or playing online bird ID games), vlogging, running at the gym, and sometimes watching Uncle Roger.</p>
       </div>
       <div className="exploring">
         <h2 className="exploring-text">What I'm up to:</h2>
         <ul>
-            <li>
-                Volunteering at <a href="https://www.curieosity.org/" target="_blank" rel="noopener noreferrer">CURIEosity</a> to help students, especially girls, get into CS & STEM.
-            </li>
-            <li>
-                Building a game about birbs lol
-            </li>
-            <li>
-                Participating in hackathons!
-            </li>
-            <li>
-                Building an AI product that helps with Social Media
-            </li>
+          <li>Leading Hook 'Em Hacks as President and running hackathons for UT students</li>
+          <li>TA for Data Structures (CS314H)</li>
+          <li>Interned on Cisco's CX Engineering team</li>
+          <li>Building iOS apps, including Glowly, a skincare ingredient scanner :0</li>
         </ul>
       </div>
     <hr className="divider" />
